@@ -67,6 +67,7 @@ about:
 
 extra:
   recipe-maintainers:
+    - "ARUNNS1"
     - conda-forge/r
 
 # Package: bayesplot
